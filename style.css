@@ -1,0 +1,19 @@
+body {
+    background-color: #f0f2f5;
+}
+
+.card {
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#studentsList p {
+    margin-bottom: 8px;
+    padding: 8px;
+    background: #fff;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+#reportBox {
+    line-height: 1.7;
+}
